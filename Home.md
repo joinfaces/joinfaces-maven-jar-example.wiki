@@ -1,0 +1,1 @@
+JoinFaces Wiki is located [here](https://github.com/joinfaces/joinfaces/wiki).
